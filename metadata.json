@@ -1,0 +1,5 @@
+{
+  "name": "Guardian First Aid",
+  "description": "Instant emergency guidance, AI symptom analysis, and critical first aid procedures.",
+  "requestFramePermissions": ["microphone"]
+}
